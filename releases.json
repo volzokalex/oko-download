@@ -1,14 +1,14 @@
 {
- "currentRelease": "0.9.6",
+ "currentRelease": "0.9.7",
  "releases": [
   {
-   "version": "0.9.6",
+   "version": "0.9.7",
    "updateTo": {
-    "version": "0.9.6",
-    "pub_date": "2026-12-22T11:49:51Z",
-    "notes": "OKO 0.9.6",
-    "name": "OKO 0.9.6",
-    "url": "https://github.com/volzokalex/oko-download/releases/download/v0.9.6/OKO-0.9.6-mac.zip"
+    "version": "0.9.7",
+    "pub_date": "2026-12-22T12:36:16Z",
+    "notes": "OKO 0.9.7",
+    "name": "OKO 0.9.7",
+    "url": "https://github.com/volzokalex/oko-download/releases/download/v0.9.7/OKO-0.9.7-mac.zip"
    }
   }
  ]
